@@ -83,7 +83,7 @@ namespace castle::handlers::play {
 
     gameEvent(connection, GameEvent::StartWaitingForChunks, 0.0f);
 
-    teleportPlayer(client, {0, 64, 0, 0, 0, 0});
+    teleportPlayer(client, {7.5, 64, 7.5, 0, 0, 0});
 
     setPlayerCenterChunk(connection, {0, 0});
     startChunkBatch(connection);
