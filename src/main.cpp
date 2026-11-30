@@ -2,6 +2,7 @@
 #include "castle/generators/registries/dimension.hpp"
 #include "castle/generators/registries/timeline.hpp"
 #include "castle/generators/registries/worldClock.hpp"
+#include "castle/io/reader.hpp"
 #include "castle/server/server.hpp"
 #include "nlohmann/json_fwd.hpp"
 #include <arpa/inet.h>
@@ -52,6 +53,8 @@ int main() {
   std::vector<uint8_t> data;
 
   printHex(data);
+
+  auto nbt = castle::nbt::io::read("./generated/1.21.11/reports/blocks.json");
 
   int serverSocket = socket(AF_INET, SOCK_STREAM, 0);
 
